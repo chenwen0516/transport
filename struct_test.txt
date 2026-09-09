@@ -48,3 +48,11 @@ neural-search 修改方案
 3. 新增类型转换方法
 - 支持 int、float、bool、string 四种类型
 - 转换失败时降级为字符串类型
+
+processor-utils 修改方案
+方案
+不修改 processor-utils
+原因
+- neural-search 依赖的 processor-utils 版本（2.2.16）与本地版本（1.7.6）包名不同，不兼容
+- 直接在 neural-search 中使用已有的 POI 依赖实现结构化解析更简单
+- 避免修改公共库带来的兼容性风险
